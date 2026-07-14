@@ -1,4 +1,24 @@
+/**
+ * @file second_largest.c
+ * @brief Finds the second largest element in an array.
+ *
+ * This program reads integer elements into an array,
+ * finds the largest and second largest elements,
+ * and displays the second largest element.
+ *
+ * @author Pritesh
+ * @date 26-06-2026
+ */
 #include <stdio.h>
+
+/**
+ * @brief Entry point of the program.
+ *
+ * Reads array elements from the user, determines the
+ * second largest element, and displays the result.
+ *
+ * @return int Returns 0 on successful execution.
+ */
 
 int main()
 {
