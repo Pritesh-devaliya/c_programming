@@ -20,8 +20,10 @@ struct abc
  */
 int main()
 {
-    struct abc a = {1, 2};
-    struct abc *ptr = &a;
+    struct abc a ;
+    a.x = 1;
+    a.y = 2;
+    struct abc ptr = a;
     printf("%d\n%d", a.x, a.y);
     return 0;
 }

@@ -10,7 +10,7 @@
  * 
  */
 #include <stdio.h>
-/**
+/**struct calculater c1[]=add,mul;
  * @brief Multiplies each element of the array by 2.
  *
  * This function receives the base address of an array and
@@ -25,7 +25,8 @@ void modifyArray(int *a, int n)
 {
     for (i = 0; i < n; i++)
     {
-        *(a + i) = *(a + i) * 2;
+        //*(a + i) = *(a + i) * 2;
+        a[i] = a[i]*2;
     }
 
     printf("Modified Array:\n");

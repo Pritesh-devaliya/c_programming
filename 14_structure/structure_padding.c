@@ -71,17 +71,7 @@ struct C
 
 // Structure 4
 
-**
- * @brief Structure D
- *
- * Member order:
- * - double
- * - int
- * - char
- *
- * Since the largest member is a double, the structure is
- * aligned according to the alignment requirement of double.
- */
+
 struct D
 {
     double d;

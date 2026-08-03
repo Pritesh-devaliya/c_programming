@@ -28,7 +28,8 @@ int main()
     for (i = 6; i >= 0; i--)
     {
        
-        printf("%d ", *(ptr + i));
+       // printf("%d ", *(ptr + i));
+       printf ("%d",ptr[i]);
     }
 
     return 0;

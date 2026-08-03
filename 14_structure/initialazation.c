@@ -22,7 +22,7 @@ struct a
  */
 int main()
 {
-    struct a a = {.x = 5, .y = 6, .z = 10};
+    struct a a = {a.x = 5, a.y = 6, a.z = 10};
 
     printf("%d %d %d\n", a.x, a.y, a.z);
 }

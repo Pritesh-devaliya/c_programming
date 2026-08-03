@@ -9,7 +9,7 @@ typedef struct
     char name[30];
     int record;
 
-} strudent;
+} strudent_t;
 /**
  * @brief Displays the details of five students.
  *
@@ -21,7 +21,7 @@ typedef struct
 int main()
 {
     int i;
-        strudent a[5] = {{"pritesh", 90},{ "raj", 80},{ "milsn", 70},{ "snemam", 76}, {"jignal", 90}};
+        strudent_t a[5] = {{"pritesh", 90},{ "raj", 80},{ "milsn", 70},{ "snemam", 76}, {"jignal", 90}};
     for (i = 0; i <= 5; i++)
     {
         printf("\n%s %d", a[i].name,a[i].record);

@@ -22,7 +22,7 @@ int main()
     //ptr = arr;
  
     printf("Initial Address : %p\n", ptr);
-    printf("Value           : %d\n", *ptr);
+    printf("Value  : %d\n", *ptr);
 
     // Increment pointer
     ptr++;

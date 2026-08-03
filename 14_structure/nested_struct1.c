@@ -35,10 +35,7 @@ int main()
     
     printf("Roll Number : %d\n", s1.roll);
     printf("Name        : %s\n", s1.name);
-    printf("Date of Birth : %02d/%02d/%04d\n",
-           s1.dob.day,
-           s1.dob.month,
-           s1.dob.year);
+    printf("Date of Birth : %d%d%d\n", s1.dob.day,s1.dob.month, s1.dob.year);
 
     return 0;
 }

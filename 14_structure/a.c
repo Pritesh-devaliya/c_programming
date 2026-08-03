@@ -12,8 +12,13 @@ int main()
 
     struct Student *ptr = &s1;
 
-    printf("Roll = %d\n", (*ptr).roll);
-    printf("Name = %s\n", (*ptr).name);
+    // printf("Roll = %d\n", (*ptr).roll);
+    // printf("Name = %s\n", (*ptr).name);
 
+ printf("Roll = %d\n", ptr->roll);
+    printf("Name = %s\n", ptr->name);
     return 0;
 }
+
+
+

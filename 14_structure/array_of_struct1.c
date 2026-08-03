@@ -40,13 +40,13 @@ int main()
     }
 
     // Output
-    printf("\n----- Car Details -----\n");
+    printf("\n Car Details -\n");
 
     for (int i = 0; i < 3; i++)
     {
         printf("\nCar %d\n", i + 1);
-        printf("Engine       : %s\n", c1[i].eng);
-        printf("Fuel         : %s\n", c1[i].fual);
+        printf("Engine     : %s\n", c1[i].eng);
+        printf("Fuel    : %s\n", c1[i].fual);
         printf("City Mileage : %.1f\n", c1[i].city_milage);
     }
 

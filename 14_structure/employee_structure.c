@@ -10,7 +10,7 @@ typedef struct {
     char name[30];
     int salary;
 
-}employee ;
+}employee_t;
 /**
  * @brief Reads and displays employee details.
  *
@@ -21,7 +21,7 @@ typedef struct {
  * @return 0 Indicates successful program execution.
  */
 int main(){
-    employee a;
+    employee_t a;
     printf ("enter the id:");
     scanf ("%d",&a.id);
     printf ("enter the name :");

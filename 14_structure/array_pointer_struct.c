@@ -30,8 +30,8 @@ int main()
     printf("Student Details\n");
     for (i=0;i<3;i++){
     printf("Roll Number : %d\n", ptr[i].roll);
-    printf("Name        : %s\n", ptr[i].name);
-    printf("Marks       : %.2f\n", ptr[i].marks);
+    printf("Name    : %s\n", ptr[i].name);
+    printf("Marks  : %.2f\n", ptr[i].marks);
     }
     return 0;
 }

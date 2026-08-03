@@ -20,11 +20,11 @@
  * @param sum Pointer to store the sum.
  * @param difference Pointer to store the difference.
  */
-void calculate(int a, int b, int *sum, int *difference)
+void calculate(int *a, int *b, int *sum, int *difference)
 
 {
-    *sum = a + b;
-    *difference = a - b;
+    *sum = *a + *b;
+    *difference = *a - *b;
 }
 /**
  * @brief Entry point of the program.
@@ -46,7 +46,7 @@ int main()
     printf("Enter second number: ");
     scanf("%d", &num2);
 
-    calculate(num1, num2, &sum, &difference);
+    calculate(&num1, &num2, &sum, &difference);
 
     printf("Sum = %d\n", sum);
     printf("Difference = %d\n", difference);

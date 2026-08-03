@@ -7,9 +7,9 @@
  */
 struct car
 {
-    char eng[50];
-    char fual[50];
-    float city_milage;
+    char eng[20];
+    char fual[20];
+    float city_milage[20];
 };
 /**
  * @brief Demonstrates the use of an array of structures.
@@ -33,8 +33,8 @@ int main()
     for (int i = 0; i < 3; i++)
     {
         printf("Car %d\n", i + 1);
-        printf("Engine       : %s\n", c1[i].eng);
-        printf("Fuel         : %s\n", c1[i].fual);
+        printf("Engine    : %s\n", c1[i].eng);
+        printf("Fuel     : %s\n", c1[i].fual);
         printf("City Mileage : %.1f\n", c1[i].city_milage);
         printf("\n");
     }

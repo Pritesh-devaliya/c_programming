@@ -8,7 +8,7 @@ typedef struct
 {
     char name[20];
     char address[20];
-} men;
+} men_t;
 /**
  * @brief Demonstrates structure assignment in C.
  *
@@ -24,12 +24,12 @@ typedef struct
  */
 int main()
 {
-    men a;
+    men_t a;
     printf("enter the name:");
     scanf("%s", a.name);
     printf("enter the address:");
     scanf("%s", a.address);
-    men b = a;
+    men_t b = a;
     printf("name is :%s", b.name);
     printf("\n address is :%s", b.address);
     return 0;

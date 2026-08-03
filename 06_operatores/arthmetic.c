@@ -3,7 +3,7 @@
 
 int main()
 {
-   int a,b;
+   auto int a,b;
    printf ("enter the first num:");
    scanf ("%d",&a);
    printf ("enter the sec num:");

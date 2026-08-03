@@ -4,9 +4,9 @@ typedef struct{
     char name[30];
     int salary;
 
-}employee;
+}employee_t;
 int main (){
-    employee emp;
+    employee_t emp;
     
     printf("Size of structure Employee = %zu bytes\n", sizeof(emp));
     

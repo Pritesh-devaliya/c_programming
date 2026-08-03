@@ -8,10 +8,12 @@ typedef struct
 } student_t;
 
 // Function to modify structure members
-void modify(student_t *s)
+void modify(student_t *s1)
 {
-    s->roll = 102;
-    s->marks = 95.50;
+    // s->roll = 102;
+    // s->marks = 95.50;
+    (*s1).roll =101;
+    (*s1).marks=55.5;
 }
 
 int main()

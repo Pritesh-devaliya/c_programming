@@ -3,13 +3,13 @@ struct car
 {
     char eng[50];
     char fual[50];
-    float city_milage[10];
+    int city_milage;
 } c1;
 int main()
 {
-    struct car c1 = {"500", "100", {20.0}};
-    printf("car eng :%s", c1.eng);
-    printf("fual is :%s", c1.fual);
-    printf("city milage :%.1f", c1.city_milage[0]);
+    struct car c1 = {"500", "100", 20};
+    printf("\ncar eng :%s", c1.eng);
+    printf("\nfual is :%s", c1.fual);
+    printf("\ncity milage :%d", c1.city_milage);
     return 0;
 }

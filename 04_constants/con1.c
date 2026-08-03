@@ -3,7 +3,7 @@
 #define a 90
 int main()
 {
-   //int 90 =44;
+  // int a =44;
    printf ("%d",a);// 90
 
     return 0;
